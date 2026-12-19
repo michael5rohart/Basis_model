@@ -1,0 +1,20 @@
+:root,
+[data-thema="oker"] {
+  --color-text: #1a1a1a;
+  --color-accent: #c9a227;
+  --color-accent-dark: #a6841c;
+  --color-accent-soft: #f3e6b8;
+  --color-bg: #faf7f0;
+  --color-text-muted: #6b6b6b;
+  --color-white: #ffffff;
+}
+
+[data-thema="camel"] {
+  --color-text: #2b2e31;
+  --color-text-muted: #5f6469;
+  --color-accent: #a8937c;
+  --color-accent-dark: #7d6b58;
+  --color-accent-soft: #e4dbd0;
+  --color-bg: #eef0f1;
+  --color-white: #ffffff;
+}
